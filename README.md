@@ -1,117 +1,196 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Anas Hussain Khan — Electronics Engineer. Embedded systems, robotics and local AI." width="100%">
-</p>
+<div align="center">
+
+# Anas Hussain Khan
+
+### Electronics Engineer · Innovator · Problem Solver
+
+> Turning ideas into practical solutions.
+
+M.Sc. Electrical Engineering — Electronics Design and Technology  
+University of Siegen, Germany
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anas-hussain-khan-k1/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-D97706?style=for-the-badge)](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-333333?style=for-the-badge)](mailto:anashussaink1@gmail.com)
+
+</div>
 
 <p align="center">
-  <a href="https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link"><strong>Explore my portfolio ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/anas-hussain-khan-k1/">Connect on LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="#selected-projects">Explore the projects ↓</a>
+  <a href="#selected-projects">Selected projects</a> ·
+  <a href="#technical-toolkit">Technical toolkit</a> ·
+  <a href="#engineering-experience">Experience</a> ·
+  <a href="#lets-connect">Contact</a>
 </p>
-
-I build systems that connect **physical hardware with useful software**: STM32 sensor firmware, ESP32 audio interfaces, Raspberry Pi voice assistants, and robotic mechanisms. I enjoy the complete engineering process—from wiring and peripheral configuration to debugging, visualization, and documentation.
-
-Currently pursuing an **M.Sc. in Electrical Engineering — Electronics Design and Technology at the University of Siegen**, while guiding student electronics and embedded projects as a **Student Lab Supervisor at eLab Siegen**.
-
-**B.E. Industrial Electronics · IIEE / NED University · CGPA 3.682/4.00 — Gold Medalist · Ranked 1st of 52**
-
-## Selected projects
-
-### 01 · STM32 attitude estimation & 3D telemetry
-**[AeroPulse / AeroScope →](https://github.com/AnasHussaink/AeroPulse-STM32-Attitude-Estimation-3D-Telemetry)**  
-A complete bench system connecting an MPU6500 IMU, STM32 firmware, an I2C LCD, and a Python 3D ground station. Complementary filtering estimates roll/pitch; UART carries telemetry to the desktop, with CSV logging and optional ThingsBoard cloud monitoring.
-
-`Embedded C` `STM32 HAL` `SPI / I2C / UART` `PySide6 / QML` `MQTT / TLS`  
-**Engineering focus:** sensor calibration, firmware-to-GUI integration, and host-side PID/motor-mixing simulation.
-
-### 02 · AURA — local AI desk companion
-**[Explore AURA →](https://github.com/AnasHussaink/Autonomous-Ubiquitous-Robotic-Assistant-on-the-Edge)**  
-A Raspberry Pi 4 voice-and-display prototype combining physical I2S audio, local speech recognition, local language-model inference, speech synthesis, and an expressive touchscreen interface.
-
-`Python` `Raspberry Pi` `ALSA / I2S` `FastAPI` `Ollama` `Faster-Whisper` `Piper`  
-**Engineering focus:** integrating Linux audio, AI services, interface states, and automatic startup on constrained hardware.
-
-### 03 · VoiceCore — ESP32-S3 voice assistant
-**[Explore VoiceCore →](https://github.com/AnasHussaink/Voice_Core_ESP32_Edge_AI_Voice-Assistant)**  
-Embedded audio capture and playback with an INMP441 microphone, MAX98357A amplifier, PSRAM buffering, WAV handling, and a capture/network/playback state machine. Speech and language processing use cloud services.
-
-`C++` `ESP32-S3` `Arduino` `I2S / DMA` `PSRAM` `HTTP`  
-**Engineering focus:** resource-aware audio pipelines and hardware–software troubleshooting.
-
-### 04 · Intelligent robotic color sorting
-**[Explore the EV3 robot →](https://github.com/AnasHussaink/Intelligent-Color-Sorting-Robot-Using-LEGO-EV3)**  
-An articulated manipulator and conveyor that classify colored objects and execute pick-and-place sequences. Combines touch-sensor homing, RGB calibration, geometric inverse kinematics, and encoder-based positioning.
-
-`MicroPython` `Pybricks` `LEGO EV3` `Kinematics` `Motor control`  
-**Engineering focus:** coordinating sensing, mechanism geometry, and repeatable motion.
-
-### 05 · EEG acquisition & classroom research prototype
-**[Explore the EEG project →](https://github.com/AnasHussaink/Enhancing-Student-Performance-Through-an-EEG-AI-Classroom-Device)**  
-A **team final-year project** spanning a TGAM wearable, Bluetooth serial acquisition, Python dashboards, logging, and enclosure development. Separate CNN–BiLSTM experiments explore public EEG data; they are distinct from the wearable's device-generated attention scores.
-
-`Python` `PySerial` `Tkinter / Matplotlib` `MATLAB` `TensorFlow / Keras`  
-**Engineering focus:** hardware integration, binary protocols, visualization, and transparent documentation of research limitations.
-
-### 06 · Semiconductor characterization
-**[Explore the BC141 laboratory work →](https://github.com/AnasHussaink/BC141-BJT-Characterization-in-a-Cleanroom-Laboratory)**  
-Hands-on BJT measurement using an MPI probe station, optical microscope alignment, and a Keysight B1500A Semiconductor Device Analyzer with EasyEXPERT.
-
-`Semiconductor measurement` `Probe alignment` `Electrical characterization`  
-**Engineering focus:** measurement setup, device contacting, and laboratory documentation.
-
-### 07 · FIR Studio — FPGA DSP and verification
-**[Explore FIR Studio →](https://github.com/AnasHussaink/FIR-Studio-FPGA-DSP)**  
-A programmable four-tap FIR accelerator on Artix-7 with signed fixed-point arithmetic, pipelining, UART coefficient updates, and a Python desktop verification workbench.
-
-`SystemVerilog` `FPGA / RTL` `Digital signal processing` `Vivado` `UART` `Python / PySide6`  
-**Engineering focus:** hardware arithmetic, self-checking simulation, and software-to-FPGA result comparisons.
-
-**Also explore:** [ESP32-S3 I2S audio lab](https://github.com/AnasHussaink/ESP32-S3-I2S-Audio-System-Microphone-Speaker-Loopback) · [Siegen student jobs guide](https://github.com/AnasHussaink/Siegen_Jobs)
-
-## Engineering toolkit
-
-| Area | Tools and practical experience |
-| :--- | :--- |
-| **Embedded firmware** | C / C++, STM32 HAL, STM32CubeIDE / CubeMX, ESP32 / ESP32-S3, Arduino, MicroPython |
-| **Interfaces & sensing** | SPI, I2C, UART, I2S, GPIO, IMU integration, calibration, DMA and audio buffering |
-| **Python & interfaces** | Python, PySide6, Qt Quick 3D / QML, PySerial, FastAPI, NumPy, pandas, Matplotlib |
-| **Robotics & control** | Homing, inverse kinematics, encoder feedback, PID concepts, motor-mixing simulation |
-| **Industrial automation** | Siemens S7-1200, WinCC, Wonderware InTouch, Honeywell Experion PKS / HC-900, PLC / DCS / SCADA |
-| **Digital & PCB design** | Verilog, Vivado, Artix-7, FSMs, RTL simulation, XDC constraints; Altium Designer, KiCad, Proteus |
-| **AI & signal work** | Local inference integration, speech interfaces, OpenCV, EEG visualization, MATLAB / Simulink |
-
-<details>
-<summary><strong>More hardware work and current technical interests</strong></summary>
-
-- **FPGA:** Verilog traffic-light FSM and parameterized LED blinker, including behavioral simulation and validation on a Digilent Arty Artix-7 board.
-- **Electronics:** PCB design, circuit debugging, analog circuits, and sensor integration.
-- **Interests:** embedded intelligence, audio/voice interfaces, practical robotics, and dependable hardware–software integration.
-
-Additional project context is available in my [portfolio](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link).
-
-</details>
-
-## Industry, teaching & community
-
-- **eLab Siegen · Student Lab Supervisor · February 2026–present:** guide electronics and embedded projects, support Arduino / ESP32 / STM32 workshops, and help students troubleshoot circuits and firmware.
-- **The Automators · Trainee Control System Engineer · April–September 2025:** Honeywell DCS / HC-900 communications, SCADA troubleshooting, Siemens HMI and PLC support.
-- **Indus Motor Company · Trainee Engineer, Automation & Robotics · October 2024–April 2025:** Kawasaki robot maintenance, industrial sensing, PLC monitoring, and process troubleshooting.
-- **MindTrack Innovators · Founder & Director · 2023–2024:** EEG-focused educational prototype development and startup leadership.
-- **IEEE IIEE Karachi · Chairperson · 2023–2024:** technical workshops, seminars, and student engineering activities.
-- **Erasmus+ Youth Exchange · Germany · January 2026:** digital responsibility and intercultural collaboration.
 
 ---
 
-### Let's build something useful
-Interested in exchanging ideas and collaborating on **embedded firmware, sensor systems, robotics, or practical AI interfaces**.
+## About me
 
-**[Portfolio](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link) · [LinkedIn](https://www.linkedin.com/in/anas-hussain-khan-k1/)**  
+I'm an electronics engineer who enjoys building complete hardware–software systems: connecting sensors, writing firmware, designing digital hardware, and bringing everything together in a working prototype.
+
+My experience spans **embedded systems, FPGA/SoC development, industrial automation, robotics, and AI applications**. Alongside my master's studies, I guide student electronics and embedded-system projects at **eLab Siegen**.
+
+- 🎓 **B.E. in Industrial Electronics:** CGPA **3.682/4.00 — Gold Medalist**, ranked **1st out of 52 students**.
+- 🔬 **Student Lab Supervisor:** project guidance, microcontroller workshops, debugging, and prototyping.
+- 🛠️ **Practical focus:** taking a system from circuit connections and code to testing and a usable interface.
+- 🌍 **International engagement:** Erasmus+ youth exchange participant, Germany, 2026.
+
+## Selected projects
+
+Explore four areas of my work, from digital hardware to complete interactive systems.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Processor architecture</h3>
+      <p><strong>RISC-V DOT4</strong><br>A custom CPU and signed INT8 instruction, running on physical FPGA hardware.</p>
+      <p><code>SystemVerilog</code> <code>RISC-V</code> <code>Artix-7</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Digital signal processing</h3>
+      <p><a href="https://github.com/AnasHussaink/FIR-Studio-FPGA-DSP"><strong>FIR Studio ↗</strong></a><br>Programmable FPGA filtering with a Python verification workbench.</p>
+      <p><code>RTL</code> <code>Fixed-point DSP</code> <code>Python</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Embedded sensing</h3>
+      <p><a href="https://github.com/AnasHussaink/AeroPulse-STM32-Attitude-Estimation-3D-Telemetry"><strong>AeroPulse ↗</strong></a><br>Sensor firmware, attitude estimation, and a live 3D desktop interface.</p>
+      <p><code>STM32</code> <code>Embedded C</code> <code>PySide6</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Local AI systems</h3>
+      <p><a href="https://github.com/AnasHussaink/Autonomous-Ubiquitous-Robotic-Assistant-on-the-Edge"><strong>AURA ↗</strong></a><br>Local voice interaction and an expressive touchscreen on Raspberry Pi.</p>
+      <p><code>Linux</code> <code>Python</code> <code>Local inference</code></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>01 · RISC-V DOT4 — Custom CPU & INT8 Accelerator — engineering details</strong></summary>
+
+A **32-bit single-cycle RV32I-subset processor** with a custom four-lane signed INT8 dot-product instruction, implemented on an **Arty A7-35T at 50 MHz**.
+
+- Developed modular SystemVerilog RTL, including the decoder, register file, ALU, memory, and control logic.
+- Integrated UART execution control and a Python/PySide6 interface for physical FPGA results and independent verification.
+- Recorded **171 versus 5 simulated whole-program cycles** against a repeated-addition software baseline: a **34.2× cycle-count ratio** for that benchmark, not measured end-to-end hardware speedup.
+
+**Stack:** SystemVerilog · RISC-V · Artix-7 · Vivado · UART · Python
+
+</details>
+
+<details>
+<summary><strong>02 · FIR Studio — FPGA DSP & Verification — engineering details</strong></summary>
+
+A **four-tap FIR accelerator** with signed 8-bit samples, Q1.7 coefficients, runtime coefficient updates, and a three-stage pipeline.
+
+- Developed self-checking SystemVerilog testbenches and a Python golden-reference model.
+- Connected the FPGA to a desktop dashboard for coefficient programming, waveform display, and hardware-output comparisons.
+- Reported **432 passing simulation checks** and **69/69 matching samples** in a hardware dashboard session.
+
+**Stack:** SystemVerilog · Artix-7 · Vivado · Fixed-point DSP · UART · PySide6
+
+</details>
+
+<details>
+<summary><strong>03 · AeroPulse — STM32 Attitude Estimation & 3D Telemetry — engineering details</strong></summary>
+
+An integrated sensor and visualization system built around **STM32F103 and an MPU6500 IMU**.
+
+- Implemented gyroscope-bias calibration, complementary roll/pitch filtering, and relative-yaw estimation.
+- Built a Python/PySide6 interface with QML-based 3D visualization and serial communication.
+- Added ThingsBoard telemetry over MQTT/TLS and **host-side PID and motor-mixing simulation**.
+
+**Stack:** Embedded C · STM32 HAL · SPI/I²C/UART · Python · QML · MQTT
+
+</details>
+
+<details>
+<summary><strong>04 · AURA — Local AI Voice Assistant — engineering details</strong></summary>
+
+A **Raspberry Pi 4 voice assistant** combining local speech processing, local language-model responses, and an expressive touchscreen interface.
+
+- Integrated openWakeWord, Faster-Whisper, Ollama/Qwen, and Piper.
+- Connected a Python backend to the interface through FastAPI and WebSocket.
+- Implemented Linux audio integration, startup services, mute/interruption handling, and recovery from service failures.
+
+**Stack:** Raspberry Pi · Python · Linux · Local AI · FastAPI · WebSocket
+
+</details>
+
+### More to explore
+
+| Project | What I explored |
+| :--- | :--- |
+| [**VoiceCore — ESP32-S3 Voice Assistant**](https://github.com/AnasHussaink/Voice_Core_ESP32_Edge_AI_Voice-Assistant) | I²S audio, local voice triggering, PSRAM buffers, and cloud-based speech/AI services |
+| [**Intelligent Color-Sorting Robot**](https://github.com/AnasHussaink/Intelligent-Color-Sorting-Robot-Using-LEGO-EV3) | LEGO EV3, MicroPython/Pybricks, inverse kinematics, calibration, and pick-and-place control |
+| [**EEG–AI Classroom Device**](https://github.com/AnasHussaink/Enhancing-Student-Performance-Through-an-EEG-AI-Classroom-Device) | Team project: TGAM EEG acquisition, serial validation, Python visualization, and classification experiments using public EEG data |
+| [**BC141 BJT Characterization**](https://github.com/AnasHussaink/BC141-BJT-Characterization-in-a-Cleanroom-Laboratory) | Probe-station alignment, electrical contacting, and semiconductor measurements with Keysight B1500A/EasyEXPERT |
+| [**ESP32-S3 I²S Audio System**](https://github.com/AnasHussaink/ESP32-S3-I2S-Audio-System-Microphone-Speaker-Loopback) | Microphone capture, speaker output, loopback, signal scaling, and audio diagnostics |
+
+## Technical toolkit
+
+| Area | Technologies and practical experience |
+| :--- | :--- |
+| **Embedded systems** | Embedded C/C++, STM32 HAL, ESP32/ESP32-S3, Arduino, Raspberry Pi, MicroPython |
+| **Interfaces & sensors** | GPIO, SPI, I²C, UART, I²S, sensor integration, calibration, serial protocols |
+| **FPGA & digital design** | SystemVerilog, Verilog, VHDL, Vivado, Vitis, Artix-7, Zynq-7000, RTL, FSMs |
+| **Processor & SoC development** | RV32I-subset CPU design, custom ISA extensions, AXI4-Lite, ARM–MicroBlaze shared memory |
+| **Verification & debugging** | Self-checking testbenches, Python reference models, waveform analysis, timing analysis, ILA/VIO |
+| **Python & interfaces** | PySide6, QML, PySerial, PyQtGraph, Tkinter, FastAPI, WebSocket |
+| **AI & signal processing** | Local inference, speech interfaces, OpenCV, TensorFlow/Keras experiments, NumPy, FIR filtering |
+| **Electronics & automation** | KiCad, Altium Designer, PLC/DCS/SCADA, Siemens S7-1200, WinCC, Honeywell Experion PKS, HC-900 |
+
+## Engineering experience
+
+**Student Lab Supervisor · eLab Siegen**  
+*University of Siegen, Germany · February 2026–present*
+
+Guide student projects in electronics and embedded systems, support Arduino/ESP32/STM32 workshops, and assist with circuit debugging, PCB design, soldering, and rapid prototyping.
+
+**Trainee Control System Engineer · The Automators**  
+*Karachi, Pakistan · April–September 2025*
+
+Worked with Honeywell Experion PKS and HC-900 integration, SCADA communication troubleshooting, Wonderware InTouch, Siemens WinCC, and PLC systems.
+
+**Trainee Engineer — Industrial Automation & Robotics · Indus Motor Company**  
+*Karachi, Pakistan · October 2024–April 2025*
+
+Supported Kawasaki robot maintenance, Siemens sensor/PLC automation, conveyor monitoring, computer-vision PPE detection, and paint-shop process troubleshooting.
+
+## Leadership & engagement
+
+<details>
+<summary><strong>Entrepreneurship, technical communities & international exchange</strong></summary>
+
+- **Founder & Director, MindTrack Innovators** · March 2023–October 2024 — EEG-based educational technology initiative.
+- **Chairperson, IEEE IIEE Karachi Chapter** · 2023–2024 — technical workshops and student activities.
+- **Innovation Program Lead, NEP-NIC Karachi** · October 2023–April 2024 — startup mentoring and product-development support.
+- **Teknofest Pakistan** — project and operations management, technical events, and workshops.
+- **Erasmus+ Youth Exchange** · January 2026 — *Online Smart: Create, Engage, Protect*, Osterholz-Scharmbeck, Germany.
+
+</details>
+
+## What I'm exploring
+
+- Embedded firmware architecture and reliable hardware–software integration.
+- FPGA/SoC systems, processor architecture, and custom hardware acceleration.
+- Fixed-point DSP and efficient signal-processing datapaths.
+- Local AI, speech interfaces, and practical intelligent electronics.
+
+---
+
+<div align="center">
+
+### Let's connect
+
+Interested in electronics, embedded systems, digital hardware, or practical engineering projects?  
+I'm happy to exchange ideas, discuss projects, and explore collaborations.
+
+[LinkedIn](https://www.linkedin.com/in/anas-hussain-khan-k1/) · [Portfolio](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link) · [Email](mailto:anashussaink1@gmail.com)
+
+**Build. Experiment. Learn. Repeat.**
+
 Siegen, Germany · English C1 · German A2 · Urdu native
 
-
-## Development and quality
-
-[![Repository quality](https://github.com/AnasHussaink/AnasHussaink/actions/workflows/quality.yml/badge.svg)](https://github.com/AnasHussaink/AnasHussaink/actions/workflows/quality.yml)
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for branch/PR workflow, local checks and CI coverage.
+</div>
