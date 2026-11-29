@@ -19,7 +19,6 @@
 [![Email](https://img.shields.io/badge/EMAIL-Get_in_touch-374151?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anashussaink1@gmail.com)
 
 ![Gold Medalist](https://img.shields.io/badge/%F0%9F%A5%87_Gold_Medalist-Ranked_1st_of_52-B45309?style=flat-square)
-![CGPA](https://img.shields.io/badge/B.E._CGPA-3.682_%2F_4.00-7C2D12?style=flat-square)
 ![Location](https://img.shields.io/badge/Based_in-Siegen%2C_Germany-30363D?style=flat-square)
 ![Profile views](https://komarev.com/ghpvc/?username=AnasHussaink&label=Profile%20views&color=D97706&style=flat-square)
 
