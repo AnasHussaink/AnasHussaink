@@ -1,23 +1,45 @@
+<!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
+
 <div align="center">
 
-# Hi, I'm Anas Hussain Khan 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:7C2D12,100:D97706&height=230&section=header&text=Anas%20Hussain%20Khan&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=Electronics%20Engineer%20%C2%B7%20Innovator%20%C2%B7%20Problem%20Solver&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Anas Hussain Khan — Electronics Engineer · Innovator · Problem Solver"/>
 
-### Electronics Engineer · Innovator · Problem Solver
+<a href="https://github.com/AnasHussaink">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=D97706&center=true&vCenter=true&width=640&lines=Turning+ideas+into+practical+solutions.;Embedded+Systems+%26+Firmware;FPGA+%26+SoC+Design;Processor+Architecture+%C2%B7+Custom+RISC-V;Industrial+Automation+%26+Robotics" alt="Typing animation: Turning ideas into practical solutions"/>
+</a>
 
-**Turning ideas into practical solutions.**
+**Embedded Systems · FPGA & SoC · Processor Architecture · Industrial Automation**
 
-Embedded Systems · FPGA & SoC · Processor Architecture · Industrial Automation
+🎓 M.Sc. Electrical Engineering — Electronics Design and Technology · **University of Siegen, Germany**
 
-M.Sc. Electrical Engineering — Electronics Design and Technology  
-**University of Siegen, Germany**
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore_my_work-D97706?style=for-the-badge)](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Let%27s_connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anas-hussain-khan-k1/)
-[![Email](https://img.shields.io/badge/EMAIL-Get_in_touch-374151?style=for-the-badge)](mailto:anashussaink1@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore_my_work-D97706?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Let%27s_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-hussain-khan-k1/)
+[![Email](https://img.shields.io/badge/EMAIL-Get_in_touch-374151?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anashussaink1@gmail.com)
+
+![Gold Medalist](https://img.shields.io/badge/%F0%9F%A5%87_Gold_Medalist-Ranked_1st_of_52-B45309?style=flat-square)
+![CGPA](https://img.shields.io/badge/B.E._CGPA-3.682_%2F_4.00-7C2D12?style=flat-square)
+![Location](https://img.shields.io/badge/Based_in-Siegen%2C_Germany-30363D?style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=AnasHussaink&label=Profile%20views&color=D97706&style=flat-square)
+
+<br/>
+
+<sub>
+<a href="#-about-me">About</a> &nbsp;•&nbsp;
+<a href="#%EF%B8%8F-what-i-work-with">Tech stack</a> &nbsp;•&nbsp;
+<a href="#-selected-engineering-projects">Projects</a> &nbsp;•&nbsp;
+<a href="#-engineering-experience">Experience</a> &nbsp;•&nbsp;
+<a href="#-leadership-teaching--community">Leadership</a> &nbsp;•&nbsp;
+<a href="#-github-activity">Activity</a> &nbsp;•&nbsp;
+<a href="#-lets-build-something-useful">Contact</a>
+</sub>
 
 </div>
 
----
+<br/>
+
+<!-- ═══════════════════════════════  ABOUT  ═══════════════════════════════ -->
 
 ## 👨‍💻 About me
 
@@ -25,42 +47,73 @@ I build engineering systems that connect **electronics, embedded software, digit
 
 My work ranges from **STM32 sensor firmware and ESP32 audio systems** to **FPGA accelerators, a custom RISC-V processor, Raspberry Pi voice assistants, and industrial control systems**. I like understanding how each part works—and solving the integration problems that appear when those parts come together.
 
+```systemverilog
+module anas_hussain_khan #(
+  parameter string BASE      = "Siegen, Germany",
+  parameter string STUDY     = "M.Sc. Electronics Design and Technology",
+  parameter string LANGUAGES = "English C1 · German A2 · Urdu native"
+) (
+  input  logic clk,        // curiosity
+  input  logic idea,
+  output logic solution    // practical, tested, usable
+);
+  // Build. Experiment. Learn. Repeat.
+  always_ff @(posedge clk)
+    solution <= learn(experiment(build(idea)));
+endmodule
+```
+
 - 🎓 Pursuing an **M.Sc. in Electrical Engineering — Electronics Design and Technology** at the University of Siegen.
 - 🥇 **B.E. in Industrial Electronics · CGPA 3.682/4.00 — Gold Medalist · Ranked 1st out of 52 students**, IIEE / NED University.
 - 🔬 **Student Lab Supervisor at eLab Siegen**, helping students develop electronics and embedded-system prototypes.
 - 🏭 Practical experience in **industrial automation, control systems, and robotics** at The Automators and Indus Motor Company.
 - 🌍 **Erasmus+ Youth Exchange participant**, with experience in technical communities, entrepreneurship, and student leadership.
 
+<br/>
+
+<!-- ═══════════════════════════════  TECH STACK  ═══════════════════════════════ -->
+
 ## 🛠️ What I work with
 
-### Embedded systems & firmware
+### 🔌 Embedded systems & firmware
 
-![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=flat-square)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square)
-![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat-square)
+![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white)
 
 I develop firmware that connects microcontrollers to sensors, displays, audio devices, and desktop applications.
+
+<details>
+<summary><b>Full toolkit</b></summary>
+<br/>
 
 - **Platforms:** STM32F103 / ARM Cortex-M3, ESP32, ESP32-S3, Arduino, and LEGO EV3.
 - **Firmware tools:** STM32 HAL, STM32CubeIDE, STM32CubeMX, Arduino environment, and Pybricks.
 - **Interfaces:** SPI, I²C, UART/USART, I²S, GPIO, and serial command/telemetry protocols.
 - **Practical work:** peripheral configuration, IMU acquisition, gyroscope calibration, complementary filtering, LCD integration, audio buffering, and hardware–firmware debugging.
 
-**In practice:** AeroPulse connects STM32 firmware and an MPU6500 IMU to an LCD and a live Python 3D interface. VoiceCore handles microphone capture, WAV data, network requests, and speaker playback on ESP32-S3.
+</details>
 
-### FPGA, RTL & processor architecture
+> [!TIP]
+> **In practice:** AeroPulse connects STM32 firmware and an MPU6500 IMU to an LCD and a live Python 3D interface. VoiceCore handles microphone capture, WAV data, network requests, and speaker playback on ESP32-S3.
 
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-7C3AED?style=flat-square)
-![Verilog](https://img.shields.io/badge/Verilog-6D28D9?style=flat-square)
-![VHDL](https://img.shields.io/badge/VHDL-5B21B6?style=flat-square)
-![Vivado](https://img.shields.io/badge/AMD_Vivado-C62828?style=flat-square)
-![Vitis](https://img.shields.io/badge/AMD_Vitis-C62828?style=flat-square)
-![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=flat-square)
+### 🧩 FPGA, RTL & processor architecture
+
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-7C3AED?style=for-the-badge)
+![Verilog](https://img.shields.io/badge/Verilog-6D28D9?style=for-the-badge)
+![VHDL](https://img.shields.io/badge/VHDL-5B21B6?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/AMD_Vivado-C62828?style=for-the-badge&logo=amd&logoColor=white)
+![Vitis](https://img.shields.io/badge/AMD_Vitis-C62828?style=for-the-badge&logo=amd&logoColor=white)
+![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=F9B21D)
 
 I design digital systems in RTL and take them through simulation, synthesis, implementation, timing analysis, and physical FPGA testing.
+
+<details>
+<summary><b>Full toolkit</b></summary>
+<br/>
 
 - **Platforms:** Digilent Arty Artix-7 / Arty A7-35T and Zybo Z7-20 / Zynq-7000.
 - **RTL design:** combinational and sequential logic, parameterized modules, counters, registers, Mealy/Moore FSMs, ALUs, and control/datapath integration.
@@ -68,17 +121,24 @@ I design digital systems in RTL and take them through simulation, synthesis, imp
 - **SoC integration:** ARM processing systems, MicroBlaze, AXI/AXI4-Lite peripherals, GPIO, Block RAM, and ARM–MicroBlaze shared-memory communication.
 - **Verification and implementation:** self-checking testbenches, Python reference models, waveform inspection, XDC constraints, setup/hold timing analysis, Clocking Wizard/MMCM, and ILA/VIO debugging.
 
-**In practice:** My RISC-V DOT4 project combines a custom CPU, arithmetic instruction, UART execution controller, and a Python verification interface. FIR Studio explores pipelined fixed-point filtering on FPGA hardware.
+</details>
 
-### Python applications & hardware integration
+> [!TIP]
+> **In practice:** My RISC-V DOT4 project combines a custom CPU, arithmetic instruction, UART execution controller, and a Python verification interface. FIR Studio explores pipelined fixed-point filtering on FPGA hardware.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
-![PySide6](https://img.shields.io/badge/PySide6-41A552?style=flat-square)
-![QML](https://img.shields.io/badge/QML-238636?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square)
+### 🐍 Python applications & hardware integration
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41A552?style=for-the-badge&logo=qt&logoColor=white)
+![QML](https://img.shields.io/badge/QML-238636?style=for-the-badge&logo=qt&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
 
 I build software that makes hardware easier to operate, inspect, and verify.
+
+<details>
+<summary><b>Full toolkit</b></summary>
+<br/>
 
 - **Desktop interfaces:** PySide6, Qt Quick 3D, QML, PyQtGraph, Tkinter, and Matplotlib.
 - **Communication:** PySerial, binary packet parsing, checksum validation, QThread/signals, and background acquisition.
@@ -86,30 +146,44 @@ I build software that makes hardware easier to operate, inspect, and verify.
 - **Application integration:** FastAPI, WebSocket, REST interfaces, MQTT with Paho, ThingsBoard telemetry, and TLS.
 - **Linux systems:** Raspberry Pi setup, ALSA audio configuration, Python environments, systemd user services, and browser kiosk deployment.
 
-**In practice:** I have developed interfaces for 3D orientation display, EEG acquisition, programmable FPGA filtering, and interactive execution of a custom CPU instruction.
+</details>
 
-### AI, audio & signal processing
+> [!TIP]
+> **In practice:** I have developed interfaces for 3D orientation display, EEG acquisition, programmable FPGA filtering, and interactive execution of a custom CPU instruction.
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square)
-![MATLAB](https://img.shields.io/badge/MATLAB-B45309?style=flat-square)
+### 🎧 AI, audio & signal processing
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-B45309?style=for-the-badge)
 
 I work on integrating AI and signal-processing methods into practical electronics and software prototypes.
+
+<details>
+<summary><b>Full toolkit</b></summary>
+<br/>
 
 - **Local voice systems:** openWakeWord, Faster-Whisper, Ollama/Qwen, Piper, and Vosk in a separate Raspberry Pi 3 project.
 - **Embedded audio:** INMP441 microphones, MAX98357A speaker output, I²S, PSRAM/DMA buffers, WAV handling, loopback, signal scaling, and noise gates.
 - **Signal processing:** FIR filters, fixed-point Q1.7 arithmetic, multiply–accumulate datapaths, EEG feature visualization, and sensor filtering.
 - **AI experiments:** OpenCV-based vision applications and TensorFlow/Keras CNN–BiLSTM experiments using public EEG data.
 
-**In practice:** AURA integrates local speech recognition, language-model responses, and speech synthesis. The EEG classroom team project combines wearable acquisition and dashboards with separate public-data classification experiments.
+</details>
 
-### Electronics, automation & robotics
+> [!TIP]
+> **In practice:** AURA integrates local speech recognition, language-model responses, and speech synthesis. The EEG classroom team project combines wearable acquisition and dashboards with separate public-data classification experiments.
 
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square)
-![Altium Designer](https://img.shields.io/badge/Altium_Designer-8D6E36?style=flat-square)
-![PLC](https://img.shields.io/badge/PLC-007A78?style=flat-square)
-![SCADA](https://img.shields.io/badge/SCADA-006B68?style=flat-square)
+### 🏭 Electronics, automation & robotics
+
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![Altium Designer](https://img.shields.io/badge/Altium_Designer-8D6E36?style=for-the-badge&logo=altiumdesigner&logoColor=white)
+![PLC](https://img.shields.io/badge/PLC-007A78?style=for-the-badge&logo=siemens&logoColor=white)
+![SCADA](https://img.shields.io/badge/SCADA-006B68?style=for-the-badge)
+
+<details open>
+<summary><b>Full toolkit</b></summary>
+<br/>
 
 - **Electronics:** schematic/layout work, PCB design, circuit assembly, soldering, analog circuits, component selection, and prototype troubleshooting; Altium Designer, KiCad, Proteus, and Multisim.
 - **Industrial control:** Siemens S7-1200, Honeywell Experion PKS / HC-900, Siemens WinCC, Wonderware InTouch, and PLC/DCS/SCADA communication troubleshooting.
@@ -117,9 +191,32 @@ I work on integrating AI and signal-processing methods into practical electronic
 - **Robotics and control:** EV3/Pybricks, homing, RGB calibration, geometric inverse kinematics, encoder-based positioning, PID concepts, and pick-and-place sequencing.
 - **Semiconductor measurement:** MPI probe-station alignment/contacting, optical microscopy, and BC141 BJT measurements using Keysight B1500A and EasyEXPERT.
 
+</details>
+
+<br/>
+
+<!-- ═══════════════════════════════  PROJECTS  ═══════════════════════════════ -->
+
 ## 🚀 Selected engineering projects
 
+| Project | Focus | Hardware | Highlight |
+| :-- | :-- | :-- | :-- |
+| 🧮 **RISC-V DOT4** | Processor architecture | Arty A7-35T | Custom INT8 instruction · 493 LUTs |
+| ⚡ **[FIR Studio](https://github.com/AnasHussaink/FIR-Studio-FPGA-DSP)** | FPGA DSP & verification | FPGA hardware | 432 sim checks · 69/69 HW samples |
+| 📡 **[AeroPulse](https://github.com/AnasHussaink/AeroPulse-STM32-Attitude-Estimation-3D-Telemetry)** | Attitude estimation & telemetry | STM32F103 · MPU6500 | Live 3D UI · MQTT/TLS |
+| 🧠 **[AURA](https://github.com/AnasHussaink/Autonomous-Ubiquitous-Robotic-Assistant-on-the-Edge)** | Local AI voice assistant | Raspberry Pi 4 | Fully local voice pipeline |
+| 🎙️ **[VoiceCore](https://github.com/AnasHussaink/Voice_Core_ESP32_Edge_AI_Voice-Assistant)** | Embedded voice interface | ESP32-S3 | I²S capture & playback |
+| 🤖 **[Color-Sorting Robot](https://github.com/AnasHussaink/Intelligent-Color-Sorting-Robot-Using-LEGO-EV3)** | Robotics & kinematics | LEGO EV3 | Geometric inverse kinematics |
+| 🔬 **[EEG–AI Classroom](https://github.com/AnasHussaink/Enhancing-Student-Performance-Through-an-EEG-AI-Classroom-Device)** | Biosignals & dashboards | TGAM wearable | Team final-year project |
+
+<br/>
+
 ### 🧮 RISC-V DOT4 — Single-Cycle CPU with a Custom INT8 Instruction
+
+![RV32I](https://img.shields.io/badge/RV32I-subset-283272?style=flat-square&logo=riscv&logoColor=F9B21D)
+![Board](https://img.shields.io/badge/Arty_A7--35T-50_MHz-C62828?style=flat-square&logo=amd&logoColor=white)
+![Resources](https://img.shields.io/badge/493_LUTs-358_FFs-D97706?style=flat-square)
+![Timing](https://img.shields.io/badge/Setup_%2F_Hold-positive_margin-2EA043?style=flat-square)
 
 Designed a **32-bit RV32I-subset processor** and integrated a four-lane signed INT8 dot-product instruction. Implemented the interactive system on **Arty A7-35T at 50 MHz**.
 
@@ -132,6 +229,11 @@ Designed a **32-bit RV32I-subset processor** and integrated a four-lane signed I
 
 ### ⚡ [FIR Studio — FPGA DSP & Verification ↗](https://github.com/AnasHussaink/FIR-Studio-FPGA-DSP)
 
+![Taps](https://img.shields.io/badge/4--tap_FIR-Q1.7-7C3AED?style=flat-square)
+![Pipeline](https://img.shields.io/badge/Pipeline-3_stages-6D28D9?style=flat-square)
+![Sim](https://img.shields.io/badge/Simulation-432_checks_passing-2EA043?style=flat-square)
+![HW](https://img.shields.io/badge/Hardware-69%2F69_samples-D97706?style=flat-square)
+
 Developed a **programmable four-tap FIR accelerator** with signed 8-bit samples, Q1.7 coefficients, and a three-stage pipelined datapath.
 
 - Implemented runtime coefficient updates and UART communication with a Python signal-analysis dashboard.
@@ -142,6 +244,11 @@ Developed a **programmable four-tap FIR accelerator** with signed 8-bit samples,
 `SystemVerilog` `Fixed-point DSP` `Pipelining` `Vivado` `PySide6` `Verification`
 
 ### 📡 [AeroPulse — STM32 Attitude Estimation & 3D Telemetry ↗](https://github.com/AnasHussaink/AeroPulse-STM32-Attitude-Estimation-3D-Telemetry)
+
+![MCU](https://img.shields.io/badge/STM32F103-Cortex--M3-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![IMU](https://img.shields.io/badge/IMU-MPU6500-30363D?style=flat-square)
+![UI](https://img.shields.io/badge/PySide6_%2F_QML-3D_UI-41A552?style=flat-square&logo=qt&logoColor=white)
+![Cloud](https://img.shields.io/badge/ThingsBoard-MQTT%2FTLS-660066?style=flat-square&logo=mqtt&logoColor=white)
 
 Built a complete sensor-to-interface system using **STM32F103, an MPU6500 IMU, an I²C LCD, and a Python desktop application**.
 
@@ -154,6 +261,10 @@ Built a complete sensor-to-interface system using **STM32F103, an MPU6500 IMU, a
 
 ### 🧠 [AURA — Local AI Voice Assistant ↗](https://github.com/AnasHussaink/Autonomous-Ubiquitous-Robotic-Assistant-on-the-Edge)
 
+![Pi](https://img.shields.io/badge/Raspberry_Pi_4-Edge_AI-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Stack](https://img.shields.io/badge/Whisper_%C2%B7_Qwen_%C2%B7_Piper-local-30363D?style=flat-square)
+![API](https://img.shields.io/badge/FastAPI-WebSocket-009688?style=flat-square&logo=fastapi&logoColor=white)
+
 Built a **Raspberry Pi 4 desk companion** with physical I²S audio, locally running AI services, and an expressive touchscreen interface.
 
 - Integrated openWakeWord, Faster-Whisper, Ollama/Qwen, and Piper into a voice-interaction pipeline.
@@ -165,6 +276,10 @@ Built a **Raspberry Pi 4 desk companion** with physical I²S audio, locally runn
 
 ### 🎙️ [VoiceCore — ESP32-S3 AI Voice Assistant ↗](https://github.com/AnasHussaink/Voice_Core_ESP32_Edge_AI_Voice-Assistant)
 
+![MCU](https://img.shields.io/badge/ESP32--S3-PSRAM-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Audio](https://img.shields.io/badge/I%C2%B2S-INMP441_%2B_MAX98357A-30363D?style=flat-square)
+![Cloud](https://img.shields.io/badge/Cloud_AI-STT_%C2%B7_LLM_%C2%B7_TTS-D97706?style=flat-square)
+
 Developed an embedded voice interface with an **INMP441 microphone, MAX98357A speaker output, and ESP32-S3**.
 
 - Implemented I²S capture/playback, PSRAM recording buffers, WAV generation/parsing, and HTTP audio transfer.
@@ -175,6 +290,9 @@ Developed an embedded voice interface with an **INMP441 microphone, MAX98357A sp
 
 ### 🤖 [Intelligent Color-Sorting Robot ↗](https://github.com/AnasHussaink/Intelligent-Color-Sorting-Robot-Using-LEGO-EV3)
 
+![EV3](https://img.shields.io/badge/LEGO_EV3-Pybricks-FFCF00?style=flat-square&logoColor=black&labelColor=D01012)
+![IK](https://img.shields.io/badge/Inverse_kinematics-geometric-30363D?style=flat-square)
+
 Developed a LEGO EV3 manipulator, gripper, and conveyor system for sensor-driven pick-and-place operation.
 
 - Implemented homing, RGB calibration, object classification, and geometric inverse kinematics.
@@ -184,6 +302,10 @@ Developed a LEGO EV3 manipulator, gripper, and conveyor system for sensor-driven
 
 ### 🔬 [EEG–AI Classroom Device ↗](https://github.com/AnasHussaink/Enhancing-Student-Performance-Through-an-EEG-AI-Classroom-Device)
 
+![Team](https://img.shields.io/badge/Team-Final--year_project-30363D?style=flat-square)
+![Sensor](https://img.shields.io/badge/TGAM-EEG_wearable-7C2D12?style=flat-square)
+![ML](https://img.shields.io/badge/CNN--BiLSTM-public_EEG_data-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
 Contributed to a **team final-year project** exploring EEG acquisition and educational interfaces, which also formed the technical foundation of MindTrack Innovators.
 
 - Worked on TGAM wearable integration, Bluetooth serial acquisition, enclosure design, and a Python dashboard.
@@ -192,57 +314,111 @@ Contributed to a **team final-year project** exploring EEG acquisition and educa
 
 `Python` `PySerial` `Tkinter / Matplotlib` `TGAM` `TensorFlow / Keras` `EEG`
 
-**Also explore:** [BC141 semiconductor characterization](https://github.com/AnasHussaink/BC141-BJT-Characterization-in-a-Cleanroom-Laboratory) · [ESP32-S3 I²S audio system](https://github.com/AnasHussaink/ESP32-S3-I2S-Audio-System-Microphone-Speaker-Loopback) · [Siegen student jobs guide](https://github.com/AnasHussaink/Siegen_Jobs)
+<br/>
+
+**📂 Also explore:** [BC141 semiconductor characterization](https://github.com/AnasHussaink/BC141-BJT-Characterization-in-a-Cleanroom-Laboratory) · [ESP32-S3 I²S audio system](https://github.com/AnasHussaink/ESP32-S3-I2S-Audio-System-Microphone-Speaker-Loopback) · [Siegen student jobs guide](https://github.com/AnasHussaink/Siegen_Jobs)
+
+<br/>
+
+<!-- ═══════════════════════════════  EXPERIENCE  ═══════════════════════════════ -->
 
 ## 💼 Engineering experience
 
-### Student Lab Supervisor · eLab Siegen
-*University of Siegen, Germany · February 2026–present*
+### 🔬 Student Lab Supervisor · eLab Siegen
+![Current](https://img.shields.io/badge/Current_role-2EA043?style=flat-square) *University of Siegen, Germany · February 2026–present*
 
 Guide students from project ideas to working electronics prototypes. Support Arduino, ESP32, and STM32 workshops; assist with firmware, sensor integration, PCB layouts, soldering, measurement equipment, and hardware–software troubleshooting. Support PCB fabrication and 3D-printing workflows.
 
-### Trainee Control System Engineer · The Automators
+### ⚙️ Trainee Control System Engineer · The Automators
 *Karachi, Pakistan · April–September 2025*
 
 Worked on Honeywell Experion PKS / HC-900 integration and communication recovery between controllers, field stations, and servers. Configured Wonderware InTouch, modified Siemens WinCC interfaces, and supported PLC troubleshooting and logic updates.
 
-### Trainee Engineer — Industrial Automation & Robotics · Indus Motor Company
+### 🦾 Trainee Engineer — Industrial Automation & Robotics · Indus Motor Company
 *Karachi, Pakistan · October 2024–April 2025*
 
 Supported Kawasaki KJ-264 robot maintenance and industrial equipment troubleshooting. Worked on Siemens sensor/PLC sludge-pool automation, conveyor-chain monitoring, Python-based PPE detection, and paint-shop process analysis.
 
-### Electronic Engineering Intern · Load Services
+### 🔧 Electronic Engineering Intern · Load Services
 *Karachi, Pakistan · May–June 2024*
 
 Developed microcontroller/sensor prototypes, programmed in C/C++ and Arduino, diagnosed PCB faults, and supported circuit testing and PLC/HMI work.
 
+<br/>
+
+<!-- ═══════════════════════════════  LEADERSHIP  ═══════════════════════════════ -->
+
 ## 🌍 Leadership, teaching & community
 
-- **MindTrack Innovators · Founder & Director · March 2023–October 2024:** educational technology prototyping, R&D, and partnership development.
-- **IEEE IIEE Karachi Chapter · Chairperson · 2023–2024:** technical seminars, workshops, and student engineering activities.
-- **NEP-NIC Karachi · Innovation Program Lead · October 2023–April 2024:** startup mentoring and product-development support.
-- **Teknofest Pakistan · Project & Operations Management:** event planning, sponsorship, logistics, technical workshops, and team coordination.
-- **Powering Connections · Founder & Project Lead · June 2021–January 2023:** USB-cable production using PLC-assisted soldering, quality control, and supply-chain coordination.
-- **Erasmus+ Youth Exchange · Germany · January 2026:** *Online Smart: Create, Engage, Protect*—digital responsibility and intercultural collaboration.
-- **Community contribution:** STEM teaching, student mentoring, flood-relief support, blood-donation drives, and humanitarian initiatives.
+| Role | Period | What I did |
+| :-- | :-- | :-- |
+| **MindTrack Innovators** · Founder & Director | Mar 2023 – Oct 2024 | Educational technology prototyping, R&D, and partnership development. |
+| **IEEE IIEE Karachi Chapter** · Chairperson | 2023 – 2024 | Technical seminars, workshops, and student engineering activities. |
+| **NEP-NIC Karachi** · Innovation Program Lead | Oct 2023 – Apr 2024 | Startup mentoring and product-development support. |
+| **Teknofest Pakistan** · Project & Operations Management | — | Event planning, sponsorship, logistics, technical workshops, and team coordination. |
+| **Powering Connections** · Founder & Project Lead | Jun 2021 – Jan 2023 | USB-cable production using PLC-assisted soldering, quality control, and supply-chain coordination. |
+| **Erasmus+ Youth Exchange** · Germany | Jan 2026 | *Online Smart: Create, Engage, Protect*—digital responsibility and intercultural collaboration. |
+
+**Community contribution:** STEM teaching, student mentoring, flood-relief support, blood-donation drives, and humanitarian initiatives.
+
+<br/>
+
+<!-- ═══════════════════════════════  EXPLORING  ═══════════════════════════════ -->
 
 ## 🌱 Continuing to explore
 
-Embedded firmware architecture · FPGA/SoC integration · RISC-V and hardware acceleration · Fixed-point DSP · Local AI and voice interfaces · Practical robotics
+![](https://img.shields.io/badge/Embedded_firmware_architecture-1F2937?style=flat-square)
+![](https://img.shields.io/badge/FPGA%2FSoC_integration-1F2937?style=flat-square)
+![](https://img.shields.io/badge/RISC--V_%26_hardware_acceleration-1F2937?style=flat-square)
+![](https://img.shields.io/badge/Fixed--point_DSP-1F2937?style=flat-square)
+![](https://img.shields.io/badge/Local_AI_%26_voice_interfaces-1F2937?style=flat-square)
+![](https://img.shields.io/badge/Practical_robotics-1F2937?style=flat-square)
 
----
+<br/>
+
+<!-- ═══════════════════════════════  GITHUB ACTIVITY  ═══════════════════════════════ -->
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AnasHussaink&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=D97706&icon_color=F59E0B&text_color=C9D1D9&ring_color=D97706">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=AnasHussaink&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=FFFFFF&title_color=B45309&icon_color=D97706&text_color=24292F&ring_color=D97706">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AnasHussaink&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=D97706&text_color=C9D1D9">
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnasHussaink&layout=compact&langs_count=8&hide_border=true&bg_color=FFFFFF&title_color=B45309&text_color=24292F">
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnasHussaink/AnasHussaink/output/github-snake-dark.svg">
+  <img alt="Contribution snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/AnasHussaink/AnasHussaink/output/github-snake.svg">
+</picture>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════════  CONTACT  ═══════════════════════════════ -->
 
 <div align="center">
 
 ## 🤝 Let's build something useful
 
-I'm interested in exchanging ideas and collaborating on electronics, embedded systems,  
+I'm interested in exchanging ideas and collaborating on electronics, embedded systems,<br/>
 digital hardware, robotics, and practical AI applications.
 
-**[Explore my portfolio](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link) · [Connect on LinkedIn](https://www.linkedin.com/in/anas-hussain-khan-k1/) · [Email me](mailto:anashussaink1@gmail.com)**
+[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-D97706?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/Anas-Hussain-Khan-2bbcc46b30a080e39611d4e9058fe91e?source=copy_link)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-hussain-khan-k1/)
+[![Email](https://img.shields.io/badge/Email_me-374151?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anashussaink1@gmail.com)
 
-Siegen, Germany · English C1 · German A2 · Urdu native
+📍 Siegen, Germany &nbsp;·&nbsp; 🗣️ English C1 · German A2 · Urdu native
 
 **Build. Experiment. Learn. Repeat.** ⚡
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,45:7C2D12,100:0D1117&height=120&section=footer" width="100%" alt=""/>
 
 </div>
