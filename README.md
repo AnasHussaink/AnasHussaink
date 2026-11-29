@@ -29,6 +29,7 @@
 <a href="#%EF%B8%8F-what-i-work-with">Tech stack</a> &nbsp;•&nbsp;
 <a href="#-selected-engineering-projects">Projects</a> &nbsp;•&nbsp;
 <a href="#-engineering-experience">Experience</a> &nbsp;•&nbsp;
+<a href="#-awards--recognition">Awards</a> &nbsp;•&nbsp;
 <a href="#-leadership-teaching--community">Leadership</a> &nbsp;•&nbsp;
 <a href="#-github-activity">Activity</a> &nbsp;•&nbsp;
 <a href="#-lets-build-something-useful">Contact</a>
@@ -200,7 +201,7 @@ I work on integrating AI and signal-processing methods into practical electronic
 
 | Project | Focus | Hardware | Highlight |
 | :-- | :-- | :-- | :-- |
-| 🧮 **RISC-V DOT4** | Processor architecture | Arty A7-35T | Custom INT8 instruction · 493 LUTs |
+| 🧮 **[RISC-V DOT4](https://github.com/AnasHussaink/RISC-V-DOT4-Studio)** | Processor architecture | Arty A7-35T | Custom INT8 instruction · 493 LUTs |
 | ⚡ **[FIR Studio](https://github.com/AnasHussaink/FIR-Studio-FPGA-DSP)** | FPGA DSP & verification | FPGA hardware | 432 sim checks · 69/69 HW samples |
 | 📡 **[AeroPulse](https://github.com/AnasHussaink/AeroPulse-STM32-Attitude-Estimation-3D-Telemetry)** | Attitude estimation & telemetry | STM32F103 · MPU6500 | Live 3D UI · MQTT/TLS |
 | 🧠 **[AURA](https://github.com/AnasHussaink/Autonomous-Ubiquitous-Robotic-Assistant-on-the-Edge)** | Local AI voice assistant | Raspberry Pi 4 | Fully local voice pipeline |
@@ -210,7 +211,7 @@ I work on integrating AI and signal-processing methods into practical electronic
 
 <br/>
 
-### 🧮 RISC-V DOT4 — Single-Cycle CPU with a Custom INT8 Instruction
+### 🧮 [RISC-V DOT4 — Single-Cycle CPU with a Custom INT8 Instruction ↗](https://github.com/AnasHussaink/RISC-V-DOT4-Studio)
 
 ![RV32I](https://img.shields.io/badge/RV32I-subset-283272?style=flat-square&logo=riscv&logoColor=F9B21D)
 ![Board](https://img.shields.io/badge/Arty_A7--35T-50_MHz-C62828?style=flat-square&logo=amd&logoColor=white)
@@ -224,6 +225,35 @@ Designed a **32-bit RV32I-subset processor** and integrated a four-lane signed I
 - Reported **493 LUTs and 358 flip-flops**, with positive setup and hold timing margins in the final interactive implementation.
 - Recorded **171 versus 5 simulated whole-program cycles** against a repeated-addition software baseline—a **34.2× cycle-count ratio** for that benchmark, not measured end-to-end speedup.
 
+```asm
+# One custom instruction: four signed INT8 multiplies + accumulate
+DOT4  x5, x2, x3        # encoding 0x0031028B
+# x2 = [1, 2, 3, 4]   x3 = [5, 6, 7, 8]
+# x5 = 1·5 + 2·6 + 3·7 + 4·8 = 70
+```
+
+<details>
+<summary><b>How the interactive system works</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+  GUI["PySide6 GUI<br/>operands + Python reference"] -- "9-byte request<br/>0xA5 + 8 × INT8" --> RX["UART RX<br/>115200 8N1"]
+  RX --> CTRL["Command /<br/>execution FSM"]
+  CTRL -- "load x2, x3 · run" --> CPU["RV32I single-cycle core<br/>+ DOT4 unit"]
+  CPU -- "x5 result" --> CTRL
+  CTRL --> TX["UART TX"]
+  TX -- "6-byte response<br/>0x5A + status + INT32" --> GUI
+```
+
+| Clock | LUTs | Flip-flops | Setup WNS | Hold WHS | Failing endpoints |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| 50 MHz (MMCM) | 493 (2.37 %) | 358 (0.86 %) | +4.811 ns | +0.048 ns | 0 |
+
+New operands go in over USB-UART without reprogramming the FPGA; the GUI compares every hardware result against an independent Python calculation (PASS/FAIL).
+
+</details>
+
 `SystemVerilog` `Computer architecture` `Custom ISA` `Artix-7` `UART` `Python`
 
 ### ⚡ [FIR Studio — FPGA DSP & Verification ↗](https://github.com/AnasHussaink/FIR-Studio-FPGA-DSP)
@@ -232,10 +262,12 @@ Designed a **32-bit RV32I-subset processor** and integrated a four-lane signed I
 ![Pipeline](https://img.shields.io/badge/Pipeline-3_stages-6D28D9?style=flat-square)
 ![Sim](https://img.shields.io/badge/Simulation-432_checks_passing-2EA043?style=flat-square)
 ![HW](https://img.shields.io/badge/Hardware-69%2F69_samples-D97706?style=flat-square)
+![Resources](https://img.shields.io/badge/2_DSP48E1-153_LUTs_%C2%B7_96_FFs-C62828?style=flat-square&logo=amd&logoColor=white)
 
 Developed a **programmable four-tap FIR accelerator** with signed 8-bit samples, Q1.7 coefficients, and a three-stage pipelined datapath.
 
-- Implemented runtime coefficient updates and UART communication with a Python signal-analysis dashboard.
+- Implemented runtime coefficient updates and UART communication with a Python signal-analysis dashboard, using custom UART RX/TX at 115200 baud and an `S`/`C` command protocol.
+- Implemented the programmable design on Arty A7-35T using **2 DSP48E1 blocks, 153 LUTs, and 96 flip-flops**, with placement-and-routing timing closure.
 - Developed self-checking testbenches and a golden-reference model, reporting **432 passing simulation checks**.
 - Reported **69/69 matching samples** during a hardware dashboard session.
 - Compared post-synthesis setup timing margin: **+3.190 ns to +5.576 ns at a 100 MHz target**. This is a timing-margin improvement, not a throughput measurement.
@@ -315,7 +347,16 @@ Contributed to a **team final-year project** exploring EEG acquisition and educa
 
 <br/>
 
-**📂 Also explore:** [BC141 semiconductor characterization](https://github.com/AnasHussaink/BC141-BJT-Characterization-in-a-Cleanroom-Laboratory) · [ESP32-S3 I²S audio system](https://github.com/AnasHussaink/ESP32-S3-I2S-Audio-System-Microphone-Speaker-Loopback) · [Siegen student jobs guide](https://github.com/AnasHussaink/Siegen_Jobs)
+### 📂 More hardware work
+
+| Project | What it covers | Link |
+| :-- | :-- | :-- |
+| 🧱 **Zynq SoC embedded systems** · University of Siegen lab | Zybo Z7-20 · ARM + MicroBlaze shared memory · custom AXI4-Lite IP · GPIO/BRAM · ILA/VIO | Lab work |
+| 🚦 **FPGA traffic-light controller** | Verilog FSM · 1 s enable from 100 MHz clock · XDC · tested on Arty Artix-7 | Lab work |
+| 🔬 **BC141 BJT characterization** | Cleanroom · MPI probe station · Keysight B1500A / EasyEXPERT | [Repo ↗](https://github.com/AnasHussaink/BC141-BJT-Characterization-in-a-Cleanroom-Laboratory) |
+| 🔊 **ESP32-S3 I²S audio system** | INMP441 mic · MAX98357A speaker · loopback · noise gate | [Repo ↗](https://github.com/AnasHussaink/ESP32-S3-I2S-Audio-System-Microphone-Speaker-Loopback) |
+| 🗣️ **Raspberry Pi 3 offline voice assistant** | Vosk speech recognition · ALSA · hybrid grammar commands | — |
+| 🌐 **Siegen student jobs guide** | Responsive HTML5/CSS3 single-page guide | [Repo ↗](https://github.com/AnasHussaink/Siegen_Jobs) |
 
 <br/>
 
@@ -331,17 +372,35 @@ Guide students from project ideas to working electronics prototypes. Support Ard
 ### ⚙️ Trainee Control System Engineer · The Automators
 *Karachi, Pakistan · April–September 2025*
 
-Worked on Honeywell Experion PKS / HC-900 integration and communication recovery between controllers, field stations, and servers. Configured Wonderware InTouch, modified Siemens WinCC interfaces, and supported PLC troubleshooting and logic updates.
+Worked on Honeywell Experion PKS / HC-900 integration and communication recovery between controllers, field stations, and servers. Configured Wonderware InTouch, modified Siemens WinCC interfaces, and supported Siemens S7-1200 PLC troubleshooting and logic updates; also worked with Allen-Bradley control systems.
 
 ### 🦾 Trainee Engineer — Industrial Automation & Robotics · Indus Motor Company
 *Karachi, Pakistan · October 2024–April 2025*
 
-Supported Kawasaki KJ-264 robot maintenance and industrial equipment troubleshooting. Worked on Siemens sensor/PLC sludge-pool automation, conveyor-chain monitoring, Python-based PPE detection, and paint-shop process analysis.
+Supported Kawasaki KJ-264 robot maintenance and industrial equipment troubleshooting. Worked on Siemens sensor/PLC sludge-pool automation, conveyor-chain monitoring, Python-based PPE detection, I-Board digital operations tracking, and paint-shop process analysis.
 
 ### 🔧 Electronic Engineering Intern · Load Services
 *Karachi, Pakistan · May–June 2024*
 
 Developed microcontroller/sensor prototypes, programmed in C/C++ and Arduino, diagnosed PCB faults, and supported circuit testing and PLC/HMI work.
+
+<br/>
+
+<!-- ═══════════════════════════════  AWARDS  ═══════════════════════════════ -->
+
+## 🏆 Awards & recognition
+
+| | Recognition | Year |
+| :-: | :-- | :-: |
+| 🥇 | **Gold Medal** — ranked 1st of 52, B.E. Industrial Electronics (IIEE / NED University) | 2024 |
+| 🏅 | **Presidential recognition** for AI-based educational innovation, Pakistan | 2024 |
+| 🏆 | **SEE Pakistan — World Startup Championship**, winner · Lahore | 2024 |
+| 🏆 | **Zindagi Prize**, Sindh regional winner · Jamshoro | 2024 |
+| 🎖️ | **AI Conference Award** · Pak-Austria Fachhochschule, Haripur | 2024 |
+| 🎖️ | **National Idea Bank III**, finalist | 2024 |
+| 🏆 | **Pitch Your Idea**, winner · Teknofest Pakistan, Karachi | 2023 |
+| 🎖️ | **Innovation Flair Award** · Generation | 2023 |
+| 🚀 | **Top 10 Emerging Startups**, NEP Cohort 5 — MindTrack Innovators | 2023 |
 
 <br/>
 
@@ -351,14 +410,14 @@ Developed microcontroller/sensor prototypes, programmed in C/C++ and Arduino, di
 
 | Role | Period | What I did |
 | :-- | :-- | :-- |
-| **MindTrack Innovators** · Founder & Director | Mar 2023 – Oct 2024 | Educational technology prototyping, R&D, and partnership development. |
+| **MindTrack Innovators** · Founder & Director | Mar 2023 – Oct 2024 | Educational technology prototyping, R&D, and partnership development; NEP-NIC incubation and a Top 10 Emerging Startup in NEP Cohort 5. |
 | **IEEE IIEE Karachi Chapter** · Chairperson | 2023 – 2024 | Technical seminars, workshops, and student engineering activities. |
-| **NEP-NIC Karachi** · Innovation Program Lead | Oct 2023 – Apr 2024 | Startup mentoring and product-development support. |
+| **NEP-NIC Karachi** · Innovation Program Lead | Oct 2023 – Apr 2024 | Mentored 10+ startups on product development and scaling. |
 | **Teknofest Pakistan** · Project & Operations Management | — | Event planning, sponsorship, logistics, technical workshops, and team coordination. |
 | **Powering Connections** · Founder & Project Lead | Jun 2021 – Jan 2023 | USB-cable production using PLC-assisted soldering, quality control, and supply-chain coordination. |
 | **Erasmus+ Youth Exchange** · Germany | Jan 2026 | *Online Smart: Create, Engage, Protect*—digital responsibility and intercultural collaboration. |
 
-**Community contribution:** STEM teaching, student mentoring, flood-relief support, blood-donation drives, and humanitarian initiatives.
+**Community contribution:** STEM teaching and robotics/IoT workshops, student mentoring with Study Aid Project, Al-Khidmat flood-relief support, Indus Hospital blood-donation drives, and humanitarian initiatives.
 
 <br/>
 
@@ -414,7 +473,7 @@ digital hardware, robotics, and practical AI applications.
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-hussain-khan-k1/)
 [![Email](https://img.shields.io/badge/Email_me-374151?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anashussaink1@gmail.com)
 
-📍 Siegen, Germany &nbsp;·&nbsp; 🗣️ English C1 · German A2 · Urdu native
+📍 Siegen, Germany &nbsp;·&nbsp; 🗣️ English C1 (IELTS Academic 7.0) · German A2 · Urdu native
 
 **Build. Experiment. Learn. Repeat.** ⚡
 
